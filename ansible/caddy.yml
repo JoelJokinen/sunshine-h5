@@ -9,3 +9,7 @@
         name: caddy
         state: present
         update_cache: true
+    - name: Asenna UFW
+      ansible.builtin.apt:
+        name: ufw
+        state: present
