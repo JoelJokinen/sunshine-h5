@@ -1,0 +1,11 @@
+---
+- name: Asenna Caddy
+  hosts: localhost
+  connection: local
+  become: true
+  tasks:
+    - name: Asenna Caddy
+      ansible.builtin.apt:
+        name: caddy
+        state: present
+        update_cache: true
